@@ -1,0 +1,234 @@
+{
+ "slug": "4th-root-dental-airoli",
+ "name": "4th Root Dental",
+ "short_name": "4th Root Dental",
+ "brand_mark": "4",
+ "tagline": "Dental Clinic · Airoli, Navi Mumbai",
+ "city": "Navi Mumbai",
+ "area": "Sector 3, Airoli",
+ "state": "Maharashtra",
+ "pincode": "400708",
+ "address": "Opposite Airoli Railway Station, Akanksha Co-op. Housing Society, Swatantryaveer Sawarkar Marg, Sector 3, Airoli, Navi Mumbai, Maharashtra 400708",
+ "landmark": "Opposite Airoli Railway Station, Sector 3.",
+ "phone_display": "091676 43491",
+ "phone_tel": "+919167643491",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 456,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=4th+ROOT+DENTAL+Airoli",
+ "maps_embed": null,
+ "site_url": "https://4th-root-dental-airoli.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "10:00 AM – 1:00 PM, 5:00 – 7:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed"
+  }
+ ],
+ "hours_summary": "Mon–Sat 10 AM–1 PM & 5–7 PM · Sun Closed",
+ "open_hours": {
+  "0": [],
+  "1": [
+   [
+    10,
+    13
+   ],
+   [
+    17,
+    19
+   ]
+  ],
+  "2": [
+   [
+    10,
+    13
+   ],
+   [
+    17,
+    19
+   ]
+  ],
+  "3": [
+   [
+    10,
+    13
+   ],
+   [
+    17,
+    19
+   ]
+  ],
+  "4": [
+   [
+    10,
+    13
+   ],
+   [
+    17,
+    19
+   ]
+  ],
+  "5": [
+   [
+    10,
+    13
+   ],
+   [
+    17,
+    19
+   ]
+  ],
+  "6": [
+   [
+    10,
+    13
+   ],
+   [
+    17,
+    19
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Dipali Wagh",
+  "role": "Chief Dental Surgeon",
+  "qualifications": "BDS",
+  "bio": [
+   "Dr. Dipali Wagh leads care at 4th Root Dental in Sector 3, Airoli, directly opposite Airoli Railway Station. Patients who have visited for over a decade describe a smooth, gentle hand — root canal treatment and cleaning that barely feels like treatment at all.",
+   "Her approach is calm and detailed: every procedure is explained before it begins, so you know what will happen, why it is needed and what it will cost before you sit in the chair."
+  ],
+  "focus": [
+   "Root Canal Treatment",
+   "Painless Dentistry",
+   "Wisdom Tooth Surgery",
+   "Dentures"
+  ]
+ },
+ "languages": [
+  "Hindi",
+  "Marathi",
+  "English"
+ ],
+ "services_listed": [
+  "root-canal",
+  "cleaning-whitening",
+  "dentures",
+  "oral-surgery"
+ ],
+ "facilities": [
+  "Multispeciality oral and dental care",
+  "Appointment-based visits"
+ ],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#0e7490",
+  "accent_d": "#155e75",
+  "accent_soft": "#e0f2f7",
+  "ink": "#082f3a",
+  "ink_2": "#0e4250",
+  "glow": "rgba(14,116,144,.22)"
+ },
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "real-02.jpg",
+  "doctor": "real-04.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "real-02.jpg",
+   "real-03.jpg",
+   "real-04.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Painless dentistry in *Airoli*,",
+   "opposite the station"
+  ],
+  "hero_sub": "4th Root Dental is a multispeciality oral and dental care centre in Sector 3, Airoli — rated 5.0 by 456 Google reviewers, with families trusting Dr. Dipali Wagh's gentle, pain-free care for over a decade.",
+  "why_intro": "Why Airoli families keep coming back to 4th Root Dental, year after year.",
+  "why_points": [
+   [
+    "A hand you barely feel",
+    "Reviewers repeatedly say root canal treatment and cleaning here are so smooth they hardly felt any pain at all."
+   ],
+   [
+    "Explained before it begins",
+    "Dr. Dipali Wagh handles patients calmly and explains everything in detail, so there are no surprises in the chair or the bill."
+   ],
+   [
+    "Families since 2013",
+    "Whole families have taken their dental treatment here since 2013 — and recommend the clinic to their own relatives."
+   ],
+   [
+    "Right opposite the station",
+    "In Akanksha Co-op. Housing Society on Swatantryaveer Sawarkar Marg, directly opposite Airoli Railway Station — easy to reach from anywhere in Airoli."
+   ]
+  ],
+  "about_intro": "A neighbourhood clinic with a city-wide reputation for painless care.",
+  "about_paras": [
+   "4th Root Dental describes itself simply: a multispeciality oral and dental care centre providing painless cure with care. From its home opposite Airoli Railway Station in Sector 3, the clinic has built a 5.0-star Google rating across 456 reviews — an unusual record that comes from one thing done consistently well: gentle treatment, honestly explained.",
+   "Patients mention root canals that stayed fine for 15 years, wisdom tooth surgery performed smoothly with hardly any pain, dentures made in 2012 that were still chewing comfortably a decade later, and cleaning and fillings done with reasonable charges. Many arrive because a family member sent them.",
+   "Morning and evening sessions, Monday to Saturday, make it easy to fit a visit around work or the train. Call 091676 43491 to book your appointment."
+  ],
+  "doctor_intro": "Dr. Dipali Wagh (BDS) is the dentist Airoli families recommend to their own parents — calm, precise and known for treatment you barely feel.",
+  "journey_intro": "From your first call to a finished smile, here is how treatment at 4th Root Dental usually goes.",
+  "reviews_intro": "Real words from Google reviewers of 4th Root Dental, Airoli.",
+  "location_note": "Opposite Airoli Railway Station in Sector 3 — step out of the station and the clinic is right there on Swatantryaveer Sawarkar Marg.",
+  "footer_about": "4th Root Dental — multispeciality, painless dental care opposite Airoli Railway Station, Sector 3, Navi Mumbai. Rated 5.0 on Google by 456 reviewers.",
+  "cta_title": "Tooth pain should not wait for the weekend",
+  "cta_sub": "Call 091676 43491 in the morning or evening session and get seen by Dr. Dipali Wagh in Sector 3, Airoli.",
+  "seo_title": "4th Root Dental, Airoli | Painless Dentist Opposite Airoli Station, Navi Mumbai",
+  "seo_desc": "4th Root Dental in Sector 3, Airoli, Navi Mumbai — Dr. Dipali Wagh (BDS), rated 5.0 by 456 Google reviewers. Painless root canal, cleaning, dentures and wisdom tooth surgery opposite Airoli Railway Station. Call 091676 43491."
+ },
+ "reviews": [
+  {
+   "name": "Manisha Kusalkar",
+   "stars": 5,
+   "treatment": "Root Canal Treatment",
+   "text": "I have been taking dental treatment with Dr. Deepali since last 10-15 years. Her hand is so smooth while operating the root canal or even clean up that you won't feel the pain at all."
+  },
+  {
+   "name": "Prajakta Shingote",
+   "stars": 5,
+   "treatment": "Root Canal Treatment",
+   "text": "I did the treatment of root canal from dentist Dipali Wagh, the experience was too nice and during the root canal I don't remember any pain. The surrounding is also clean and fresh."
+  },
+  {
+   "name": "Supriya More",
+   "stars": 5,
+   "treatment": "Wisdom Tooth Surgery",
+   "text": "Dr. Deepali Wagh handles patients very calmly and explains everything in detail. She performed my wisdom tooth surgery very smoothly, and I hardly felt any pain during the procedure."
+  }
+ ],
+ "faqs": [
+  [
+   "Where exactly is 4th Root Dental in Airoli?",
+   "The clinic is in Akanksha Co-op. Housing Society on Swatantryaveer Sawarkar Marg, Sector 3, Airoli — directly opposite Airoli Railway Station, Navi Mumbai 400708."
+  ],
+  [
+   "What are the clinic timings?",
+   "Monday to Saturday, 10:00 AM – 1:00 PM and 5:00 – 7:00 PM. The clinic is closed on Sundays. Call 091676 43491 to confirm your appointment."
+  ],
+  [
+   "Is root canal treatment really painless here?",
+   "That is what patients consistently report — reviewers describe root canal treatment by Dr. Dipali Wagh as smooth and pain-free, with everything explained patiently before treatment begins."
+  ],
+  [
+   "Who is the dentist at 4th Root Dental?",
+   "Dr. Dipali Wagh, BDS, leads the clinic. Families in Airoli have taken treatment with her for over a decade and recommend her to their own relatives."
+  ],
+  [
+   "Do I need an appointment?",
+   "Appointments are recommended so you do not wait. Call 091676 43491 during clinic hours to book a morning or evening slot."
+  ],
+  [
+   "What treatments are available?",
+   "The clinic is a multispeciality oral and dental care centre — patients mention root canal treatment, cleaning, fillings, dentures and wisdom tooth surgery. For any specific treatment, call the clinic to confirm."
+  ]
+ ]
+}
